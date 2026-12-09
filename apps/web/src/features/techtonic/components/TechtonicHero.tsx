@@ -96,7 +96,7 @@ export default function TechtonicHero() {
               </div>
               <div>
                 <span className="text-gray-400 block">Grand Finale</span>
-                <span className="text-white font-semibold text-sm mt-0.5 block">21 November 2025</span>
+                <span className="text-white font-semibold text-sm mt-0.5 block">21 November 2026</span>
               </div>
             </div>
           </div>
